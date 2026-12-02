@@ -1,27 +1,21 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Encryptium-Labs/encryptium/main/public/brand/encryptium-mark.svg" width="80" alt="Encryptium" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Encryptium-Lab/encryptium-lab/main/public/brand/encryptium-mark.svg" width="80" alt="Encryptium" /></p>
 
-<h1 align="center">Encryptium Labs</h1>
-<p align="center"><strong>Cryptographically Enforced Intelligence.</strong></p>
-<p align="center"><a href="https://encryptium.xyz/">Website</a> · <a href="https://encryptium.xyz/research">Research Lab</a> · <a href="https://github.com/Encryptium-Labs/encryptium">Open Source</a> · <a href="https://x.com/encryptium_">X</a></p>
+<h1 align="center">Encryptium Lab</h1>
+<p align="center"><strong>Encryption and cryptographic verification.</strong></p>
+<p align="center"><a href="https://encryptium.xyz/">Website</a> · <a href="https://encryptium.xyz/research">Interactive Lab</a> · <a href="https://github.com/Encryptium-Lab/encryptium-lab">Source Code</a> · <a href="https://x.com/encryptium_">X</a></p>
 
-Encryptium explores ciphertext-native computation, homomorphic inference and verifiable execution architectures for cryptographically isolated autonomous intelligence.
+Encryptium implements encryption, signed permissions and proof verification in an open-source application.
 
-### Encryption at the boundary of intelligence
+### Implemented operations
 
-- **Cryptographic Alignment** — signed capabilities and deterministic trust boundaries.
-- **Homomorphic Reasoning** — encrypted inputs, supported encrypted model operations and local decryption.
-- **Proof-Carrying Inference** — cryptographic receipts and zero-knowledge verification.
-- **Confidential Agent State** — encrypted memory, session-bound keys and revocable access.
-- **Verifiable Reasoning Architectures** — open research into externally enforced AI permissions.
+- **Ed25519 capabilities** — signature checks and a fixed allowlist for digest and length operations.
+- **Microsoft SEAL encryption** — client-side encryption, server evaluation of `y = 3x + 2`, and local decryption.
+- **Groth16 verification** — proof generation and verification for the circuit `y = x² + 3x + 2`.
+- **AES-GCM memory** — encrypted browser persistence with session-bound keys and revocation.
+- **Solana receipts** — optional devnet registration of receipt hashes.
 
 ### Explore Encryptium
 
-Visit **[encryptium.xyz](https://encryptium.xyz/)** for the platform and interactive research lab. Browse the **[Encryptium source](https://github.com/Encryptium-Labs/encryptium)** for the architecture, implementation and research methodology.
+Use **[encryptium.xyz](https://encryptium.xyz/)** to explore the interface, or inspect the **[implementation and methodology](https://github.com/Encryptium-Lab/encryptium-lab)**.
 
-### Research direction
-
-**Beyond Constitutional AI: Cryptographically Enforced Trust Boundaries in Autonomous Reasoning Systems.**
-
-Independent research informed by cryptography, AI alignment and security work, including Microsoft SEAL, Google CaMeL, Circom, snarkjs and Anthropic’s formal mathematics research. Upstream attribution and implementation scope are documented in the source repository. References do not imply partnerships or endorsements.
-
-The research implementations are experimental; encryption and proof guarantees apply to the supported operations described in the documentation.
+Cryptographic verification applies to the specific signatures and circuit outputs described above. It is not an independent security audit or a guarantee of model alignment. Implementation limits and upstream attribution are documented in the repository.
